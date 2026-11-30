@@ -1,0 +1,232 @@
+{
+  "encounters": 83303,
+  "positive": 9428,
+  "positive_rate": 0.11317719649952583,
+  "repeat_encounters": 24514,
+  "patients_with_repeat_visits": 13699,
+  "missing_percent": {
+    "weight": 96.86,
+    "max_glu_serum": 94.83,
+    "A1Cresult": 83.09,
+    "medical_specialty": 49.0,
+    "payer_code": 39.59,
+    "race": 2.24,
+    "diag_3": 1.44,
+    "diag_2": 0.36
+  },
+  "iqr_outliers": {
+    "time_in_hospital": {
+      "q1": 2.0,
+      "median": 4.0,
+      "q3": 6.0,
+      "upper_fence": 12.0,
+      "max": 14.0,
+      "count_above": 1819,
+      "percent_above": 2.1835948285175806
+    },
+    "num_lab_procedures": {
+      "q1": 31.0,
+      "median": 44.0,
+      "q3": 57.0,
+      "upper_fence": 96.0,
+      "max": 132.0,
+      "count_above": 105,
+      "percent_above": 0.126045880700575
+    },
+    "num_procedures": {
+      "q1": 0.0,
+      "median": 1.0,
+      "q3": 2.0,
+      "upper_fence": 5.0,
+      "max": 6.0,
+      "count_above": 4087,
+      "percent_above": 4.906185851650001
+    },
+    "num_medications": {
+      "q1": 10.0,
+      "median": 15.0,
+      "q3": 20.0,
+      "upper_fence": 35.0,
+      "max": 81.0,
+      "count_above": 2070,
+      "percent_above": 2.4849045052399075
+    },
+    "number_outpatient": {
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 0.0,
+      "upper_fence": 0.0,
+      "max": 42.0,
+      "count_above": 13633,
+      "percent_above": 16.36555706277085
+    },
+    "number_emergency": {
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 0.0,
+      "upper_fence": 0.0,
+      "max": 76.0,
+      "count_above": 9119,
+      "percent_above": 10.946784629605176
+    },
+    "number_inpatient": {
+      "q1": 0.0,
+      "median": 0.0,
+      "q3": 1.0,
+      "upper_fence": 2.5,
+      "max": 21.0,
+      "count_above": 5599,
+      "percent_above": 6.72124653373828
+    },
+    "number_diagnoses": {
+      "q1": 6.0,
+      "median": 8.0,
+      "q3": 9.0,
+      "upper_fence": 13.5,
+      "max": 16.0,
+      "count_above": 47,
+      "percent_above": 0.05642053707549548
+    }
+  },
+  "mean_by_class": {
+    "time_in_hospital": {
+      "not_readmitted_30": 4.332209813874789,
+      "readmitted_30": 4.780123037759864
+    },
+    "num_medications": {
+      "not_readmitted_30": 15.863269035532994,
+      "readmitted_30": 16.932435299109038
+    },
+    "num_lab_procedures": {
+      "not_readmitted_30": 42.74068358714044,
+      "readmitted_30": 44.163237165888845
+    },
+    "number_inpatient": {
+      "not_readmitted_30": 0.5484534686971235,
+      "readmitted_30": 1.1792532880780653
+    }
+  },
+  "rate_by_prior_inpatient": {
+    "0": {
+      "encounters": 55655,
+      "rate": 0.08558081034947444
+    },
+    "1": {
+      "encounters": 15925,
+      "rate": 0.13230769230769232
+    },
+    "2": {
+      "encounters": 6124,
+      "rate": 0.1806009144350098
+    },
+    "3": {
+      "encounters": 2723,
+      "rate": 0.20969518912963642
+    },
+    "4": {
+      "encounters": 1322,
+      "rate": 0.24508320726172467
+    },
+    "5+": {
+      "encounters": 1554,
+      "rate": 0.3584298584298584
+    }
+  },
+  "rate_by_age": {
+    "[0-10)": {
+      "encounters": 134,
+      "rate": 0.022388059701492536
+    },
+    "[10-20)": {
+      "encounters": 563,
+      "rate": 0.0586145648312611
+    },
+    "[20-30)": {
+      "encounters": 1348,
+      "rate": 0.13353115727002968
+    },
+    "[30-40)": {
+      "encounters": 3138,
+      "rate": 0.1077119184193754
+    },
+    "[40-50)": {
+      "encounters": 8005,
+      "rate": 0.1075577763897564
+    },
+    "[50-60)": {
+      "encounters": 14300,
+      "rate": 0.09664335664335665
+    },
+    "[60-70)": {
+      "encounters": 18567,
+      "rate": 0.1131577530026391
+    },
+    "[70-80)": {
+      "encounters": 21287,
+      "rate": 0.1206370085028421
+    },
+    "[80-90)": {
+      "encounters": 13793,
+      "rate": 0.12368592764445734
+    },
+    "[90-100)": {
+      "encounters": 2168,
+      "rate": 0.11808118081180811
+    }
+  },
+  "rate_by_gender": {
+    "Female": {
+      "encounters": 44750,
+      "rate": 0.11443575418994413
+    },
+    "Male": {
+      "encounters": 38550,
+      "rate": 0.11172503242542153
+    },
+    "Unknown/Invalid": {
+      "encounters": 3,
+      "rate": 0.0
+    }
+  },
+  "rate_by_race": {
+    "AfricanAmerican": {
+      "encounters": 15787,
+      "rate": 0.11509469816937987
+    },
+    "Asian": {
+      "encounters": 517,
+      "rate": 0.09671179883945841
+    },
+    "Caucasian": {
+      "encounters": 62259,
+      "rate": 0.11440916172762171
+    },
+    "Hispanic": {
+      "encounters": 1647,
+      "rate": 0.09411050394656952
+    },
+    "Missing": {
+      "encounters": 1864,
+      "rate": 0.08476394849785408
+    },
+    "Other": {
+      "encounters": 1229,
+      "rate": 0.10170870626525631
+    }
+  },
+  "correlation_with_target": {
+    "time_in_hospital": 0.048,
+    "num_lab_procedures": 0.023,
+    "num_procedures": -0.011,
+    "num_medications": 0.042,
+    "number_outpatient": 0.017,
+    "number_emergency": 0.05,
+    "number_inpatient": 0.163,
+    "number_diagnoses": 0.053
+  },
+  "strongest_feature_pair": {
+    "a": "time_in_hospital",
+    "b": "num_medications",
+    "r": 0.4638853311678725
+  }
+}

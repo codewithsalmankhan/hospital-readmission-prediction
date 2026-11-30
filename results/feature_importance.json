@@ -1,0 +1,239 @@
+{
+  "description": "Mean drop in validation ROC-AUC over 5 shuffles; fit on development folds 2-5, scored on fold 1.",
+  "models": {
+    "random_forest": [
+      {
+        "feature": "number_inpatient",
+        "mean_drop": 0.03443725769913366,
+        "std": 0.002189778149909021
+      },
+      {
+        "feature": "prior_visits_total",
+        "mean_drop": 0.019762010101729555,
+        "std": 0.0020722625974070293
+      },
+      {
+        "feature": "time_in_hospital",
+        "mean_drop": 0.008234772768637844,
+        "std": 0.0022236681372977216
+      },
+      {
+        "feature": "number_diagnoses",
+        "mean_drop": 0.0048292554488694964,
+        "std": 0.0007240232069632291
+      },
+      {
+        "feature": "diag_1_group",
+        "mean_drop": 0.00466580914910808,
+        "std": 0.0005392883891123205
+      },
+      {
+        "feature": "diabetesMed",
+        "mean_drop": 0.004191433601019856,
+        "std": 0.0006120393371725526
+      },
+      {
+        "feature": "age",
+        "mean_drop": 0.003659765520744118,
+        "std": 0.0006233472922571354
+      },
+      {
+        "feature": "diag_3_group",
+        "mean_drop": 0.0024263646363212434,
+        "std": 0.0002002557893665349
+      },
+      {
+        "feature": "num_procedures",
+        "mean_drop": 0.002371769831352477,
+        "std": 0.0009725754233711664
+      },
+      {
+        "feature": "diag_2_group",
+        "mean_drop": 0.0018122612061790555,
+        "std": 0.0007745657407409572
+      },
+      {
+        "feature": "admission_type_id",
+        "mean_drop": 0.001455988558759036,
+        "std": 0.0006489573565742376
+      },
+      {
+        "feature": "number_emergency",
+        "mean_drop": 0.0013499498942131094,
+        "std": 0.0006935028094017873
+      },
+      {
+        "feature": "any_diabetes",
+        "mean_drop": 0.0010048925980840062,
+        "std": 0.0003606676742955058
+      },
+      {
+        "feature": "num_medications",
+        "mean_drop": 0.0009716781805664487,
+        "std": 0.0010317547317304446
+      },
+      {
+        "feature": "medications_changed_count",
+        "mean_drop": 0.0009431038538652237,
+        "std": 0.0003650932303154717
+      },
+      {
+        "feature": "number_outpatient",
+        "mean_drop": 0.0007658164149866753,
+        "std": 0.00018064027525557835
+      },
+      {
+        "feature": "any_circulatory",
+        "mean_drop": 0.0007240268218831503,
+        "std": 0.0006798606257814158
+      },
+      {
+        "feature": "num_lab_procedures",
+        "mean_drop": 0.0006764173319262268,
+        "std": 0.0008138397857511652
+      },
+      {
+        "feature": "change",
+        "mean_drop": 0.0006002479031465002,
+        "std": 0.0004012866171370771
+      },
+      {
+        "feature": "gender",
+        "mean_drop": 0.0005660766917087833,
+        "std": 0.00030494754772698954
+      },
+      {
+        "feature": "race",
+        "mean_drop": 0.0003138427937231958,
+        "std": 0.0004566219784840861
+      },
+      {
+        "feature": "any_respiratory",
+        "mean_drop": 0.00027165034002154533,
+        "std": 0.0003038984594496292
+      },
+      {
+        "feature": "any_genitourinary",
+        "mean_drop": -0.00010237694946757525,
+        "std": 0.00019625726771097129
+      }
+    ],
+    "logistic": [
+      {
+        "feature": "number_inpatient",
+        "mean_drop": 0.052380891746321614,
+        "std": 0.003105437488747065
+      },
+      {
+        "feature": "prior_visits_total",
+        "mean_drop": 0.013036468236240361,
+        "std": 0.0009335552971624586
+      },
+      {
+        "feature": "diag_3_group",
+        "mean_drop": 0.008963130341949533,
+        "std": 0.001383371306120599
+      },
+      {
+        "feature": "age",
+        "mean_drop": 0.007381449276613461,
+        "std": 0.0011010311427529437
+      },
+      {
+        "feature": "number_diagnoses",
+        "mean_drop": 0.006049203666894787,
+        "std": 0.001278049151963884
+      },
+      {
+        "feature": "diag_2_group",
+        "mean_drop": 0.004485572195137122,
+        "std": 0.0016842469319737863
+      },
+      {
+        "feature": "time_in_hospital",
+        "mean_drop": 0.0039672992297449475,
+        "std": 0.0016734801734636106
+      },
+      {
+        "feature": "diag_1_group",
+        "mean_drop": 0.0034684570942672853,
+        "std": 0.0018760086970504408
+      },
+      {
+        "feature": "num_procedures",
+        "mean_drop": 0.002624701541445429,
+        "std": 0.0014747452918448566
+      },
+      {
+        "feature": "medications_changed_count",
+        "mean_drop": 0.0025764374030167623,
+        "std": 0.0006091689041815035
+      },
+      {
+        "feature": "diabetesMed",
+        "mean_drop": 0.002302923832729409,
+        "std": 0.0004616234167420657
+      },
+      {
+        "feature": "change",
+        "mean_drop": 0.0016856622632565044,
+        "std": 0.00041591980394822125
+      },
+      {
+        "feature": "any_diabetes",
+        "mean_drop": 0.001634362282464319,
+        "std": 0.0007857656194455449
+      },
+      {
+        "feature": "race",
+        "mean_drop": 0.0010670338453260043,
+        "std": 0.00019881487541022918
+      },
+      {
+        "feature": "number_outpatient",
+        "mean_drop": 0.000981116628862555,
+        "std": 0.000529480883421352
+      },
+      {
+        "feature": "number_emergency",
+        "mean_drop": 0.0006564973141428343,
+        "std": 0.00014038090290315186
+      },
+      {
+        "feature": "num_medications",
+        "mean_drop": 0.0004608869119943959,
+        "std": 0.00125045856122567
+      },
+      {
+        "feature": "any_circulatory",
+        "mean_drop": 0.0001667555118163966,
+        "std": 0.0008480534979311255
+      },
+      {
+        "feature": "gender",
+        "mean_drop": -0.00010247047067779569,
+        "std": 8.875209647979008e-05
+      },
+      {
+        "feature": "any_genitourinary",
+        "mean_drop": -0.00013213827614504402,
+        "std": 0.0001100463816699382
+      },
+      {
+        "feature": "num_lab_procedures",
+        "mean_drop": -0.00014003002750235806,
+        "std": 5.1505776609308805e-05
+      },
+      {
+        "feature": "any_respiratory",
+        "mean_drop": -0.00037745879851138755,
+        "std": 0.0004386674648454745
+      },
+      {
+        "feature": "admission_type_id",
+        "mean_drop": -0.000855222691986457,
+        "std": 0.0008634248680164016
+      }
+    ]
+  }
+}

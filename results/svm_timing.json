@@ -1,0 +1,17 @@
+{
+  "model": "SVC(kernel=rbf, class_weight=balanced), engineered features",
+  "fits": [
+    {
+      "rows": 5000,
+      "seconds": 1.4
+    },
+    {
+      "rows": 10000,
+      "seconds": 6.8
+    },
+    {
+      "rows": 20000,
+      "seconds": 37.6
+    }
+  ]
+}

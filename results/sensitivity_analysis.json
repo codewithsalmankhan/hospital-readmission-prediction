@@ -1,0 +1,200 @@
+{
+  "description": "Development patients only; same grouped folds; both versions scored on the same non-hospice validation encounters. Folds differ from the main experiment because hospice rows are added.",
+  "encounters_including_hospice": 84021,
+  "hospice_encounters": 718,
+  "hospice_positive": 40,
+  "models": [
+    {
+      "model": "logistic",
+      "params": {
+        "C": 0.01
+      },
+      "include_hospice_in_training": false,
+      "folds": [
+        {
+          "fold": 1,
+          "roc_auc": 0.6398281125872851,
+          "average_precision": 0.19203863119148296,
+          "train_encounters": 66650,
+          "validation_encounters": 16653
+        },
+        {
+          "fold": 2,
+          "roc_auc": 0.6471294257940752,
+          "average_precision": 0.21096869528706957,
+          "train_encounters": 66649,
+          "validation_encounters": 16654
+        },
+        {
+          "fold": 3,
+          "roc_auc": 0.6327808094229541,
+          "average_precision": 0.18818158250485023,
+          "train_encounters": 66642,
+          "validation_encounters": 16661
+        },
+        {
+          "fold": 4,
+          "roc_auc": 0.642970838035493,
+          "average_precision": 0.19903054890345123,
+          "train_encounters": 66635,
+          "validation_encounters": 16668
+        },
+        {
+          "fold": 5,
+          "roc_auc": 0.627653759408582,
+          "average_precision": 0.18349464056036566,
+          "train_encounters": 66636,
+          "validation_encounters": 16667
+        }
+      ],
+      "roc_auc_mean": 0.6380725890496779,
+      "roc_auc_std": 0.007836707544319607,
+      "average_precision_mean": 0.19474281968944393,
+      "average_precision_std": 0.010706863024097051
+    },
+    {
+      "model": "logistic",
+      "params": {
+        "C": 0.01
+      },
+      "include_hospice_in_training": true,
+      "folds": [
+        {
+          "fold": 1,
+          "roc_auc": 0.6397121999152674,
+          "average_precision": 0.19229328457544514,
+          "train_encounters": 67216,
+          "validation_encounters": 16653
+        },
+        {
+          "fold": 2,
+          "roc_auc": 0.6465864615927883,
+          "average_precision": 0.21084374727286131,
+          "train_encounters": 67217,
+          "validation_encounters": 16654
+        },
+        {
+          "fold": 3,
+          "roc_auc": 0.6329441155292601,
+          "average_precision": 0.18819429271886381,
+          "train_encounters": 67217,
+          "validation_encounters": 16661
+        },
+        {
+          "fold": 4,
+          "roc_auc": 0.6427149628930711,
+          "average_precision": 0.19902837083653374,
+          "train_encounters": 67217,
+          "validation_encounters": 16668
+        },
+        {
+          "fold": 5,
+          "roc_auc": 0.6278291551119188,
+          "average_precision": 0.18373589933805004,
+          "train_encounters": 67217,
+          "validation_encounters": 16667
+        }
+      ],
+      "roc_auc_mean": 0.6379573790084612,
+      "roc_auc_std": 0.007547993062589293,
+      "average_precision_mean": 0.1948191189483508,
+      "average_precision_std": 0.010578426550972528
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "min_samples_leaf": 50
+      },
+      "include_hospice_in_training": false,
+      "folds": [
+        {
+          "fold": 1,
+          "roc_auc": 0.648120343206626,
+          "average_precision": 0.20414019661446073,
+          "train_encounters": 66650,
+          "validation_encounters": 16653
+        },
+        {
+          "fold": 2,
+          "roc_auc": 0.6541092430380493,
+          "average_precision": 0.2079705113585616,
+          "train_encounters": 66649,
+          "validation_encounters": 16654
+        },
+        {
+          "fold": 3,
+          "roc_auc": 0.6371160554686082,
+          "average_precision": 0.1854111194581347,
+          "train_encounters": 66642,
+          "validation_encounters": 16661
+        },
+        {
+          "fold": 4,
+          "roc_auc": 0.6470653436516054,
+          "average_precision": 0.19910134697198312,
+          "train_encounters": 66635,
+          "validation_encounters": 16668
+        },
+        {
+          "fold": 5,
+          "roc_auc": 0.6413009986238072,
+          "average_precision": 0.19320418948437884,
+          "train_encounters": 66636,
+          "validation_encounters": 16667
+        }
+      ],
+      "roc_auc_mean": 0.6455423967977392,
+      "roc_auc_std": 0.00654501176425154,
+      "average_precision_mean": 0.19796547277750381,
+      "average_precision_std": 0.008941473976948201
+    },
+    {
+      "model": "random_forest",
+      "params": {
+        "min_samples_leaf": 50
+      },
+      "include_hospice_in_training": true,
+      "folds": [
+        {
+          "fold": 1,
+          "roc_auc": 0.647582258400739,
+          "average_precision": 0.2024272063538715,
+          "train_encounters": 67216,
+          "validation_encounters": 16653
+        },
+        {
+          "fold": 2,
+          "roc_auc": 0.6540187548432028,
+          "average_precision": 0.20857853284980354,
+          "train_encounters": 67217,
+          "validation_encounters": 16654
+        },
+        {
+          "fold": 3,
+          "roc_auc": 0.6362428767484413,
+          "average_precision": 0.18381586244174272,
+          "train_encounters": 67217,
+          "validation_encounters": 16661
+        },
+        {
+          "fold": 4,
+          "roc_auc": 0.6471730937993979,
+          "average_precision": 0.20219901504539461,
+          "train_encounters": 67217,
+          "validation_encounters": 16668
+        },
+        {
+          "fold": 5,
+          "roc_auc": 0.6410256660571386,
+          "average_precision": 0.18990389870824145,
+          "train_encounters": 67217,
+          "validation_encounters": 16667
+        }
+      ],
+      "roc_auc_mean": 0.645208529969784,
+      "roc_auc_std": 0.006800614829223963,
+      "average_precision_mean": 0.19738490307981077,
+      "average_precision_std": 0.010173275455788946
+    }
+  ]
+}
